@@ -4,6 +4,12 @@
 
 Evidence Atlas is a local retrieval augmented question answering workspace for operational handbooks and policy documents. Instead of trusting an unrestricted model response it exposes the exact passages behind every answer. The default engine is extractive and runs without a GPU or external credentials. An optional local Ollama model can turn selected evidence into a synthesized response.
 
+## Browser demo
+
+The browser preview in `docs/` runs hybrid retrieval and source citation directly in the browser. You can index text or Markdown and ask questions without a server. PDF parsing and optional local language model synthesis require the Python application. Document content is stored in browser storage.
+
+Preview locally with `python -m http.server 8080 --directory docs` and open http://localhost:8080. The browser implementation can be tested with `node docs/engine.test.mjs`.
+
 ## What makes it different
 
 * Text and PDF ingestion with page references and duplicate detection
