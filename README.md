@@ -6,6 +6,8 @@ Evidence Atlas is a local retrieval augmented question answering workspace for o
 
 ## Browser demo
 
+**[Open the live demo](https://muhibsiddiqi.github.io/evidence-atlas/)**
+
 The browser preview in `docs/` runs hybrid retrieval and source citation directly in the browser. You can index text or Markdown and ask questions without a server. PDF parsing and optional local language model synthesis require the Python application. Document content is stored in browser storage.
 
 Preview locally with `python -m http.server 8080 --directory docs` and open http://localhost:8080. The browser implementation can be tested with `node docs/engine.test.mjs`.
